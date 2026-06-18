@@ -1,4 +1,4 @@
-# ChatCord+ : Real-Time Chat Application
+# Talk_Rey : Chat Application
 
 A lightweight real-time chat application built with **Node.js, Express, and Socket.IO** that enables users to join chat rooms and exchange messages instantly.
 
